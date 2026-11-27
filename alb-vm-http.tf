@@ -12,7 +12,7 @@ locals {
   # The following settings are predefined. Change them only if necessary.
   network_name        = "alb-network"        # Network name
   subnet_a_name       = "alb-subnet-a"       # Subnet-a name
-  subnet_b_name       = "alb-subnet-b"       # Subnet-b name
+  subnet_d_name       = "alb-subnet-d"       # Subnet-d name
   subnet_d_name       = "alb-subnet-d"       # Subnet-d name
   security_group_name = "alb-security-group" # Security group name
   static_address_name = "alb-static-address" # Static address name
